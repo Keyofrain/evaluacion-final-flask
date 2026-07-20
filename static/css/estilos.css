@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f8;
+    color: #333;
+}
+
+.pagina {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 520px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+    padding: 28px;
+}
+
+h1 {
+    margin-top: 0;
+    text-align: center;
+    color: #2a2a4d;
+}
+
+form {
+    display: grid;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd4e1;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="password"]:focus {
+    border-color: #677dcb;
+    outline: none;
+}
+
+.boton {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: opacity 0.2s ease;
+}
+
+.boton:hover {
+    opacity: 0.92;
+}
+
+.boton-principal {
+    background-color: #2d6cdf;
+    color: #fff;
+    border: none;
+}
+
+.boton-secundario {
+    background-color: #e2e8f0;
+    color: #333;
+    border: none;
+}
+
+.boton-ejercicio1 {
+    background-color: #9b5de5;
+    color: #fff;
+}
+
+.boton-ejercicio2 {
+    background-color: #35b77f;
+    color: #fff;
+}
+
+.botones-menu {
+    display: grid;
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.botones-resultado {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 24px;
+}
+
+.mensaje {
+    padding: 14px 16px;
+    border-radius: 10px;
+    background-color: #fff1f2;
+    border: 1px solid #f9c0cb;
+    color: #9b2c3f;
+    font-weight: 600;
+}
+
+.resultado-texto {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.resultado-lista {
+    background-color: #f8fafc;
+    border-radius: 12px;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+.resultado-lista p {
+    margin: 10px 0;
+}
+
+@media (max-width: 560px) {
+    .contenedor {
+        padding: 20px;
+    }
+
+    .botones-resultado {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

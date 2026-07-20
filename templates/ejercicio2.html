@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block contenido %}
+    <h1>Inicio de sesión</h1>
+    {% if error %}
+        <div class="mensaje error">{{ error }}</div>
+    {% endif %}
+    <form method="post" action="/ejercicio2">
+        <label for="usuario">Nombre de usuario</label>
+        <input type="text" id="usuario" name="usuario" value="{{ valores.usuario }}" required>
+
+        <label for="contrasena">Contraseña</label>
+        <input type="password" id="contrasena" name="contrasena" required>
+
+        <button class="boton boton-principal" type="submit">Ingresar</button>
+    </form>
+    <a class="boton boton-secundario" href="/">Volver al menú principal</a>
+{% endblock %}

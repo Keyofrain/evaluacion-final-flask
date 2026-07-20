@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block contenido %}
+    <h1>{{ datos.titulo }}</h1>
+    {% if datos.nombre %}
+        <div class="resultado-lista">
+            <p><strong>Nombre:</strong> {{ datos.nombre }}</p>
+            <p><strong>Edad:</strong> {{ datos.edad }}</p>
+            <p><strong>Cantidad de tarros:</strong> {{ datos.tarros }}</p>
+            <p><strong>Total sin descuento:</strong> {{ datos.total_sin_descuento }}</p>
+            <p><strong>Porcentaje de descuento:</strong> {{ datos.porcentaje_descuento }}</p>
+            <p><strong>Valor del descuento:</strong> {{ datos.valor_descuento }}</p>
+            <p><strong>Total a pagar:</strong> {{ datos.total_final }}</p>
+        </div>
+    {% elif datos.mensaje %}
+        <div class="resultado-texto">{{ datos.mensaje }}</div>
+    {% endif %}
+    <div class="botones-resultado">
+        <a class="boton boton-secundario" href="{{ datos.volver_ejercicio }}">Volver</a>
+        <a class="boton boton-principal" href="/">Menú principal</a>
+    </div>
+{% endblock %}
